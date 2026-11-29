@@ -1,0 +1,18 @@
+{
+  "endpoints": [
+    {
+      "name": "opencode-local",
+      "host": "127.0.0.1",
+      "port": 11434,
+      "path": "/v1/chat/completions",
+      "model": "opencode-free",
+      "rpm": 20,
+      "weight": 1,
+      "keys": []
+    }
+  ],
+  "proxies": [
+    {"type": "http", "host": "proxy.example.com", "port": 3128},
+    {"type": "socks5", "host": "socks.example.com", "port": 1080}
+  ]
+}
